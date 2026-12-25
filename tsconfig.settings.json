@@ -1,7 +1,6 @@
 {
 	"exclude": ["node_modules", "highlight.js"],
 	"compilerOptions": {
-		"esModuleInterop": true,
 		"noEmit": true,
 		"skipLibCheck": true,
 		"target": "es2023",
